@@ -1,11 +1,17 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-08T10:01:38.040Z",
+    "lastUpdated": "2026-12-09T09:59:25.706Z",
     "status": "active"
   },
   "countries": {
     "US": {
       "currency": "USD",
+      "netflix.com": [],
+      "youtube.com": [],
+      "spotify.com": []
+    },
+    "NZ": {
+      "currency": "NZD",
       "netflix.com": [],
       "youtube.com": [
         {
@@ -15,22 +21,26 @@
       ],
       "spotify.com": []
     },
-    "NZ": {
-      "currency": "NZD",
-      "netflix.com": [],
-      "youtube.com": [],
-      "spotify.com": []
-    },
     "AU": {
       "currency": "AUD",
       "netflix.com": [],
-      "youtube.com": [],
+      "youtube.com": [
+        {
+          "name": "Premium",
+          "cost": 1
+        }
+      ],
       "spotify.com": []
     },
     "GB": {
       "currency": "GBP",
       "netflix.com": [],
-      "youtube.com": [],
+      "youtube.com": [
+        {
+          "name": "Premium",
+          "cost": 1
+        }
+      ],
       "spotify.com": []
     },
     "CA": {
@@ -160,12 +170,7 @@
     "ZA": {
       "currency": "ZAR",
       "netflix.com": [],
-      "youtube.com": [
-        {
-          "name": "Premium",
-          "cost": 1
-        }
-      ],
+      "youtube.com": [],
       "spotify.com": []
     },
     "AE": {
@@ -182,6 +187,12 @@
     "SA": {
       "currency": "SAR",
       "netflix.com": [],
+      "youtube.com": [],
+      "spotify.com": []
+    },
+    "CH": {
+      "currency": "CHF",
+      "netflix.com": [],
       "youtube.com": [
         {
           "name": "Premium",
@@ -190,16 +201,15 @@
       ],
       "spotify.com": []
     },
-    "CH": {
-      "currency": "CHF",
-      "netflix.com": [],
-      "youtube.com": [],
-      "spotify.com": []
-    },
     "AT": {
       "currency": "EUR",
       "netflix.com": [],
-      "youtube.com": [],
+      "youtube.com": [
+        {
+          "name": "Premium",
+          "cost": 1
+        }
+      ],
       "spotify.com": []
     },
     "BE": {
