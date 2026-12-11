@@ -1,6 +1,6 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-10T13:20:00.999Z",
+    "lastUpdated": "2026-12-11T13:55:46.397Z",
     "status": "active"
   },
   "countries": {
@@ -51,12 +51,7 @@
     "CA": {
       "currency": "CAD",
       "netflix.com": [],
-      "youtube.com": [
-        {
-          "name": "Premium",
-          "cost": 1
-        }
-      ],
+      "youtube.com": [],
       "spotify.com": []
     },
     "IE": {
@@ -180,12 +175,7 @@
     "ZA": {
       "currency": "ZAR",
       "netflix.com": [],
-      "youtube.com": [
-        {
-          "name": "Premium",
-          "cost": 1
-        }
-      ],
+      "youtube.com": [],
       "spotify.com": []
     },
     "AE": {
