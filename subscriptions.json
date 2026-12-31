@@ -1,6 +1,6 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-30T05:14:16.705Z",
+    "lastUpdated": "2026-12-31T05:17:13.329Z",
     "status": "active"
   },
   "countries": {
@@ -29,12 +29,7 @@
     "AU": {
       "currency": "AUD",
       "netflix.com": [],
-      "youtube.com": [
-        {
-          "name": "Premium",
-          "cost": 1
-        }
-      ],
+      "youtube.com": [],
       "spotify.com": []
     },
     "GB": {
@@ -235,12 +230,7 @@
     "BE": {
       "currency": "EUR",
       "netflix.com": [],
-      "youtube.com": [
-        {
-          "name": "Premium",
-          "cost": 1
-        }
-      ],
+      "youtube.com": [],
       "spotify.com": []
     },
     "PL": {
